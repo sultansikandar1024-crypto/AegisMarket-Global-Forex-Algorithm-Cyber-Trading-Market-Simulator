@@ -1,0 +1,2 @@
+# AegisMarket-Global-Forex-Algorithm-Cyber-Trading-Market-Simulator
+This project is an advanced, console-based Global Forex Algorithm &amp; Cyber-Trading Market Simulator developed in pure C++ using core Object-Oriented Programming (OOP) concepts.To fulfill academic evaluation rubrics, the system incorporates complex abstract inheritance hierarchies, dynamic runtime polymorphism, object composition models.
